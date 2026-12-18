@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bannerleague.sancakligi",
+        "sha256_cert_fingerprints": ["6D:DF:3C:3F:33:15:38:9B:F0:56:D8:FD:6A:78:93:65:75:AE:A8:68:9B:8D:15:B0:FB:01:99:50:DA:94:9E:69"]
+      }
+    }]
